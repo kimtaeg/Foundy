@@ -1,18 +1,18 @@
 # Foundy
 
 <p align="center">
-  <img src=".github/readme/slide-cover.png" alt="Foundy 표지" width="840" />
+  <img src=".github/readme/slide-cover.jpg" alt="Foundy 표지" width="840" />
 </p>
 
 <p align="center">
-  <b>계약하기 전에, 걸릴 것을 AI가 먼저 찾아 드려요</b><br/>
+  <b>주소만 넣으면, 계약 전 확인할 것과 개업 일정까지</b><br/>
   카페·음식점을 여는 청년을 위한 창업 전 사전 점검 에이전트<br/><br/>
-  2026 대한민국 청년 CAREER FAIR AI 해커톤 (주관: 대한상공회의소) 출품작 · Team TODO
+  2026 대한민국 청년 CAREER FAIR AI 해커톤 (주관: 대한상공회의소) 출품작 · Team 씨몽키즈
 </p>
 
 <p align="center">
   <a href="https://foundy-frontend.vercel.app"><img src="https://img.shields.io/badge/서비스_바로가기-foundy--frontend.vercel.app-0F766E?style=for-the-badge" /></a>
-  <a href="TODO_시연영상_링크"><img src="https://img.shields.io/badge/시연_영상-3분-111827?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://youtu.be/tHIXQ1BQFsg"><img src="https://img.shields.io/badge/시연_영상-3분-111827?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
 > 이 서비스는 법률 자문이 아닌 사전 점검 도구입니다.
@@ -20,8 +20,6 @@
 ---
 
 ## 프로젝트 소개
-
-<p align="center"><img src=".github/readme/slide-problem.png" alt="문제 정의" width="840" /></p>
 
 청년 창업자는 점포를 계약한 뒤에야 문제를 알게 되는 경우가 많습니다. 술을 팔려던 카페가 알고 보니 술을 팔 수 없는 용도의 층이었거나, 정해 둔 가게 이름이 이미 등록된 상표와 비슷한 식입니다. 필요한 정보는 건축물대장, 법령, 상표 검색에 흩어져 있고, 무엇을 봐야 하는지부터 알기 어렵습니다.
 
@@ -31,13 +29,13 @@ Foundy는 주소, 업종, 가게 이름, 개업 예정일만 넣으면 건축물
 
 ## 서비스 화면
 
-| 내 가게 홈 | 점검 리포트 · 결과 카드 |
+| 가게 등록 | 점검 리포트 |
 |:-:|:-:|
-| <img src=".github/readme/app-dashboard.png" width="420" /> | <img src=".github/readme/app-report.png" width="420" /> |
-| 개업 체크리스트 | AI 상담 |
-| <img src=".github/readme/app-checklist.png" width="420" /> | <img src=".github/readme/app-chat.png" width="420" /> |
-| 상권 분석 | 지원사업 |
-| <img src=".github/readme/app-sites.png" width="420" /> | <img src=".github/readme/app-grants.png" width="420" /> |
+| <img src=".github/readme/app-onboarding.png" width="420" /> | <img src=".github/readme/app-report.png" width="420" /> |
+| 개업 체크리스트 | 서류함 |
+| <img src=".github/readme/app-checklist.png" width="420" /> | <img src=".github/readme/app-documents.png" width="420" /> |
+| 지원사업 | 상권 분석 |
+| <img src=".github/readme/app-grants.png" width="420" /> | <img src=".github/readme/app-sites.jpg" width="420" /> |
 
 ---
 
@@ -251,12 +249,12 @@ cd backend && pytest
 
 ---
 
-## Team TODO
+## Team 씨몽키즈
 
-|<img src="https://github.com/kimtaeg.png" width="150" height="150"/>|<img src="https://github.com/TODO.png" width="150" height="150"/>|<img src="https://github.com/cocham.png" width="150" height="150"/>|<img src="https://github.com/TODO.png" width="150" height="150"/>|<img src="https://github.com/CatIsApple.png" width="150" height="150"/>|
+|<img src="https://github.com/kimtaeg.png" width="150" height="150"/>|<img src="https://github.com/rlatmdgus388.png" width="150" height="150"/>|<img src="https://github.com/cocham.png" width="150" height="150"/>|<img src="https://github.com/kylekim0868-cpu.png" width="150" height="150"/>|<img src="https://github.com/CatIsApple.png" width="150" height="150"/>|
 |:-:|:-:|:-:|:-:|:-:|
-|[김태규](https://github.com/kimtaeg)|[TODO](https://github.com/TODO)|[김민희](https://github.com/cocham)|[김영민](https://github.com/TODO)|[TODO](https://github.com/CatIsApple)|
-|백엔드 · DB · 배포|TODO|TODO|TODO|TODO|
+|[김태규](https://github.com/kimtaeg)|[김승현](https://github.com/rlatmdgus388)|[김민희](https://github.com/cocham)|[김영민](https://github.com/kylekim0868-cpu)|[김다온](https://github.com/CatIsApple)|
+|백엔드 · DB · 배포<br/>외부 API 안정화 · 임대료 비교|AI · 법령 RAG<br/>적용 판정 · AI 상담 · 지원사업|백엔드 API<br/>가게 등록 · 마이페이지 · 건물 용도 판정|외부 API 연동<br/>주소 · 건축물대장 · 법령 · 상표 · 분석 실행|프론트엔드 · 디자인|
 
 ---
 
