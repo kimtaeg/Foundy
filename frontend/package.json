@@ -32,6 +32,7 @@
     "test:rent": "node tests/rent-card.mjs"
   },
   "dependencies": {
+    "@sentry/nextjs": "^11.25.0",
     "next": "^16.0.0",
     "proj4": "^2.23.0",
     "react": "^19.0.0",
